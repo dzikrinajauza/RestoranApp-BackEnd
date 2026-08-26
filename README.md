@@ -129,4 +129,9 @@ Setiap folder tugas adalah kumpulan source file independen dalam package `restor
 
 ## 👤 Author
 
-Dibuat oleh **dzikr** sebagai bagian dari tugas perkuliahan Universitas Terbuka.
+[Dzikrina Jauza Hasna] Front-End | [dzikrinajauza@gmail.com] · 🔗 https://www.linkedin.com/in/dzikrinajauza/ ·
+
+## 📄 Lisensi
+
+Proyek ini dirilis di bawah lisensi MIT - Untuk keperluan pembelajaran/tugas dan dapat digunakan secara bebas dengan mencantumkan kredit kepada pembuat asli.
+
