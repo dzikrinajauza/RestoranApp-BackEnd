@@ -19,7 +19,7 @@ Setiap tugas dikembangkan di project NetBeans terpisah dan disimpan dalam folder
 
 ## 📦 Tugas 1 — Dasar Class, Object, dan Struktur Keputusan
 
-**Lokasi**: [`https://github.com/dzikrinajauza/RestoranApp-BackEnd/tree/main/Tugas%201`](./Tugas-1)
+**Lokasi**: https://github.com/dzikrinajauza/RestoranApp-BackEnd/tree/main/Tugas%201
 
 ### Deskripsi
 Simulasi pemesanan sederhana di **Restoran Jinhit**. Pelanggan memesan tepat **4 slot menu** (ditanya berurutan 4 kali), lalu sistem menghitung total, pajak, biaya layanan, diskon, dan penawaran BOGO, kemudian mencetak struk ke layar.
