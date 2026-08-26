@@ -45,7 +45,7 @@ Simulasi pemesanan sederhana di **Restoran Jinhit**. Pelanggan memesan tepat **4
 
 ## 📦 Tugas 2 — Struktur Pengulangan & Manajemen Menu Dinamis
 
-**Lokasi**: [`tugas-2/`](./tugas-2)
+**Lokasi**: https://github.com/dzikrinajauza/RestoranApp-BackEnd/tree/main/Tugas%202
 
 ### Deskripsi
 Pengembangan dari Tugas 1: pemesanan kini **tidak dibatasi jumlahnya** (pelanggan input menu berulang kali sampai mengetik `"selesai"`), dan aplikasi punya **dua mode utama** — mode Pelanggan (buat pesanan) dan mode Admin (kelola menu: tambah, ubah harga, hapus), lengkap dengan konfirmasi sebelum eksekusi dan penanganan input tidak valid yang terus mengulang.
@@ -77,7 +77,7 @@ Pengembangan dari Tugas 1: pemesanan kini **tidak dibatasi jumlahnya** (pelangga
 
 ## 📦 Tugas 3 — OOP Lanjutan: Abstraction, Inheritance, Polymorphism
 
-**Lokasi**: [`tugas-3/`](./tugas-3)
+**Lokasi**:https://github.com/dzikrinajauza/RestoranApp-BackEnd/tree/main/Tugas%203
 
 ### Deskripsi
 Pengembangan penuh menjadi aplikasi manajemen restoran berbasis **hierarki class**. Setiap item menu kini adalah objek polymorphic dari kelas abstrak `MenuItem`, dengan tiga turunan: `Makanan`, `Minuman`, dan `Diskon` — masing-masing punya tampilan dan atribut khasnya sendiri. Pesanan dicatat dalam kelas `Pesanan` yang menghitung subtotal dan menerapkan diskon secara otomatis berdasarkan aturan yang terdaftar di menu.
